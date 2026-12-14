@@ -7,7 +7,7 @@
   "units": "harmonized activity index, in Aqua MODIS detections (not a fire count)",
   "method": "H2: overlap-window calibration per calendar month, empirical-Bayes shrinkage",
   "calibration": {
-    "pooled": 6.4312,
+    "pooled": 6.4313,
     "monthly": {
       "01": {
         "factor": 5.4683,
@@ -46,9 +46,9 @@
         "aqua": 1487
       },
       "07": {
-        "factor": 5.9167,
-        "raw_ratio": 5.9133,
-        "viiRs": 18000,
+        "factor": 5.917,
+        "raw_ratio": 5.9136,
+        "viiRs": 18001,
         "aqua": 3044
       },
       "08": {
@@ -165,9 +165,9 @@
         "error_pct": 7.1
       },
       "2020": {
-        "index": 1099.5,
+        "index": 1099.6,
         "aqua": 992.0,
-        "raw": 16239.0,
+        "raw": 16240.0,
         "error_pct": 10.8
       },
       "2021": {
@@ -179,8 +179,8 @@
       "2022": {
         "index": 2553.7,
         "aqua": 2634.0,
-        "raw": 38480.0,
-        "error_pct": -3.0
+        "raw": 38481.0,
+        "error_pct": -3.1
       },
       "2023": {
         "index": 1129.2,
@@ -236,9 +236,9 @@
           "error_pct": 11.9
         },
         "2020": {
-          "index": 1092.5,
+          "index": 1092.7,
           "aqua": 992.0,
-          "raw_viirs": 7044.0,
+          "raw_viirs": 7045.0,
           "error_pct": 10.1
         }
       },
@@ -291,18 +291,18 @@
   },
   "coverage": {
     "first_month": "2000-11",
-    "last_month": "2026-11"
+    "last_month": "2026-12"
   },
   "boundary": {
-    "in_bbox": 809205,
-    "in_boundary": 428290,
+    "in_bbox": 811087,
+    "in_boundary": 429352,
     "geometry": "data/aoi/spain.geojson"
   },
   "artifacts": {
     "calendar": "data/processed/calendar/spain.parquet",
     "hotspots": "data/processed/hotspots/spain.parquet"
   },
-  "rows": 312,
+  "rows": 313,
   "limitations": [
     "An index is comparable across years; it is not a count of fires.",
     "One VIIRS at a time: NOAA-20 and NOAA-21 are used only to fill the record, never added to the sum.",
