@@ -10,7 +10,7 @@
     "pooled": 6.3274,
     "monthly": {
       "01": {
-        "factor": 6.6758,
+        "factor": 6.6757,
         "raw_ratio": 7.2391,
         "viiRs": 333,
         "aqua": 46
@@ -28,7 +28,7 @@
         "aqua": 101
       },
       "04": {
-        "factor": 9.8541,
+        "factor": 9.854,
         "raw_ratio": 16.0,
         "viiRs": 144,
         "aqua": 9
@@ -58,7 +58,7 @@
         "aqua": 116
       },
       "09": {
-        "factor": 8.7738,
+        "factor": 8.7737,
         "raw_ratio": 11.4375,
         "viiRs": 183,
         "aqua": 16
@@ -96,7 +96,7 @@
     "shrink_k": 20.0,
     "prior": {
       "region": "spain",
-      "pooled": 6.4312
+      "pooled": 6.4313
     },
     "overlap_first": "2012-02",
     "calibration_last_year": 2025
@@ -294,18 +294,18 @@
   },
   "coverage": {
     "first_month": "2000-11",
-    "last_month": "2026-11"
+    "last_month": "2026-12"
   },
   "boundary": {
-    "in_bbox": 38604,
-    "in_boundary": 18252,
+    "in_bbox": 38705,
+    "in_boundary": 18306,
     "geometry": "data/aoi/aragon.geojson"
   },
   "artifacts": {
     "calendar": "data/processed/calendar/aragon.parquet",
     "hotspots": "data/processed/hotspots/aragon.parquet"
   },
-  "rows": 293,
+  "rows": 294,
   "limitations": [
     "An index is comparable across years; it is not a count of fires.",
     "One VIIRS at a time: NOAA-20 and NOAA-21 are used only to fill the record, never added to the sum.",
